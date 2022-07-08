@@ -1,1 +1,1 @@
-test
+Tyler - created several classes, still designing, will look to create a datastructure object
