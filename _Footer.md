@@ -1,1 +1,1 @@
-maybe a new page for each new standup?
+This footer persists through every page.
