@@ -1,0 +1,1 @@
+Tyler - worked non designing, started a few classes, will work on developing a arraylist datastructure
