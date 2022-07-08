@@ -1,1 +1,1 @@
-Tyler - created several classes, still designing, will look to create a datastructure object
+this is a footer.
