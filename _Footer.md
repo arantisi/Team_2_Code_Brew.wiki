@@ -1,1 +1,1 @@
-this is a footer.
+maybe a new page for each new standup?
