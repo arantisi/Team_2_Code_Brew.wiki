@@ -1,0 +1,1 @@
+Tyler - Users can be written to the database. Need to work on pulling users out, accounts, transactions
