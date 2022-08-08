@@ -1,0 +1,1 @@
+Goal: Discuss project 2
