@@ -1,0 +1,1 @@
+Testing in progress, now that we don't have to do controllers, it'll be much easier. Zane should finish watchlist front-end soon. Rework buttons, testing shall continue, fixing the endpoints by putting prexisting info in the URL. 
