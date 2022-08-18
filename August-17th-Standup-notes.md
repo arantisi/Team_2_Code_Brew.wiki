@@ -1,0 +1,1 @@
+Security issues as well as object undefined error. Zane needs help wiht the javascript programming. Tyler and Abraham will fix security issue while Tyler and Zane will work on JavaScript
